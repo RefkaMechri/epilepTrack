@@ -1,69 +1,69 @@
-🧠 EpilepTrack – Triage EEG par IA pour les urgences neurologiques
+# 🧠 EpilepTrack – Triage EEG par IA pour les urgences neurologiques  
+**« Aucun signal cérébral ne reste sans réponse »**
 
-« Aucun signal cérébral ne reste sans réponse »
+🎥 **Vidéo de démonstration** *(à ajouter)*
 
-🎥 Vidéo de démonstration
+---
 
-🔄 Workflow EpilepTrack
+## 🔄 Workflow EpilepTrack
+Développé en collaboration avec un neurophysiologiste tunisien à l’hôpital **Farhat Hached**.
 
-Développé en collaboration avec un neurophysiologiste tunisien à l’hôpital Farhat Hached.
+---
 
-🚀 Le Problème
+## 🚀 Le Problème
 
-En Tunisie, l’interprétation des signaux EEG nécessite souvent le transfert physique du patient ou des données vers l’un des deux seuls services de neurophysiologie disponibles.
+En Tunisie, l’interprétation des signaux EEG nécessite souvent le transfert physique du patient ou des données vers l’un des deux seuls services de neurophysiologie disponibles.  
 Cela entraîne :
 
-⌛ De longs délais d’interprétation des EEG
+- ⌛ **De longs délais d’interprétation des EEG**
+- ❌ **Une indisponibilité fréquente des spécialistes**
+- 🧠 **Un risque de retard de diagnostic** pour l’épilepsie et d’autres troubles neurologiques
 
-❌ Une indisponibilité fréquente des spécialistes
+---
 
-🧠 Un risque de retard de diagnostic pour l’épilepsie et d’autres troubles neurologiques
+## 💡 Notre Solution
 
-💡 Notre Solution
+**EpilepTrack** permet :
 
-EpilepTrack permet :
+- 📡 **L’acquisition locale des signaux EEG**
+- 🧠 **Une interprétation initiale basée sur l’IA**, accessible aux non-spécialistes
+- 👨‍⚕️ **Une validation à distance par un neurophysiologiste**
+- 🔄 **Un processus décisionnel plus rapide, décentralisé et efficace**
 
-📡 L’acquisition locale des signaux EEG
+---
 
-🧠 Une interprétation initiale basée sur l’IA, accessible aux non-spécialistes
+## 🚨 Pourquoi c’est crucial  
+### La crise de la neurophysiologie en Tunisie
 
-👨‍⚕️ Une validation à distance par un neurophysiologiste
+| Indicateur | Système actuel | Avec EpilepTrack |
+|-----------|---------------|------------------|
+| Délai d’interprétation | ~72 h | < 1 h |
+| Couverture spécialisée | 2 centres | Nationale |
+| Détection en urgence | Manuelle | Assistée par IA |
 
-🔄 Un processus décisionnel plus rapide, décentralisé et efficace
+📉 **Impact estimé : réduction de 40 % des risques de crises non traitées**
 
-🚨 Pourquoi c’est crucial
-La crise de la neurophysiologie en Tunisie
-Indicateur	Système actuel	Avec EpilepTrack
-Délai d’interprétation	~72 h	< 1 h
-Couverture spécialisée	2 centres	Nationale
-Détection en urgence	Manuelle	Assistée par IA
+---
 
-📉 Impact estimé : réduction de 40 % des risques de crises non traitées
+## ✨ Fonctionnalités clés
 
-✨ Fonctionnalités clés
+- 📊 **Importation et visualisation des signaux EEG**
+- 🤖 **Assistance à l’interprétation par intelligence artificielle**
+- 🧠 **Modèles de deep learning intégrés pour l’analyse EEG**
+- 🧑‍⚕️ **Consultation à distance avec des neurophysiologistes**
+- 🕓 **Réduction significative du délai de diagnostic**
+- 🔐 **Gestion sécurisée des signaux des patients**
+- ☁️ **Compatible cloud pour un déploiement évolutif**
 
-📊 Importation et visualisation des signaux EEG
+---
 
-🤖 Assistance à l’interprétation par IA
+## 🛠 Stack Technique
 
-🧠 Modèles de deep learning intégrés pour l’analyse EEG
+- **Python (Flask)** – Backend
+- **React.js** – Frontend
+- **TensorFlow / Keras** – Deep Learning
+- **MySQL** – Base de données
+- **Bibliothèques EEG** : MNE, SciPy, etc.
 
-🧑‍⚕️ Consultation à distance avec des neurophysiologistes
+---
 
-🕓 Réduction significative du délai de diagnostic
-
-🔐 Gestion sécurisée des signaux des patients
-
-☁️ Compatible cloud pour un déploiement scalable
-
-🛠 Stack Technique
-
-Python (Flask) – Backend
-
-React.js – Frontend
-
-TensorFlow / Keras – Deep Learning
-
-MySQL – Base de données
-
-Bibliothèques EEG : MNE, SciPy, etc.
